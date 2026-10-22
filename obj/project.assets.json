@@ -13,9 +13,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\PC\\CsLabs\\vuz.csproj",
-      "projectName": "vuz",
-      "projectPath": "C:\\Users\\PC\\CsLabs\\vuz.csproj",
+      "projectUniqueName": "C:\\Users\\PC\\CsLabs\\CsLabs.csproj",
+      "projectName": "CsLabs",
+      "projectPath": "C:\\Users\\PC\\CsLabs\\CsLabs.csproj",
       "packagesPath": "C:\\Users\\PC\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\PC\\CsLabs\\obj\\",
       "projectStyle": "PackageReference",
