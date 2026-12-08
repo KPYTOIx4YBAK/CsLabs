@@ -12,25 +12,25 @@ namespace ServerMonitoring
             Console.WriteLine("--- Мониторинг игрового сервера ---");
 
             Console.Write("Название сервера: ");
-            string name = Console.ReadLine();
+            string name = Console.ReadLine() ?? "Без имени";
 
             Console.Write("Максимум игроков: ");
-            int maxPlayers = int.Parse(Console.ReadLine());
+            int maxPlayers = int.Parse(Console.ReadLine() ?? "0");
 
             Console.Write("Текущий онлайн: ");
-            int online = int.Parse(Console.ReadLine());
+            int online = int.Parse(Console.ReadLine() ?? "0");
 
             Console.Write("Всего ОЗУ на хостинге (ГБ): ");
-            double maxRam = double.Parse(Console.ReadLine());
+            double maxRam = double.Parse(Console.ReadLine() ?? "0.0");
 
             Console.Write("Занято ОЗУ сервером (ГБ): ");
-            double usedRam = double.Parse(Console.ReadLine());
+            double usedRam = double.Parse(Console.ReadLine() ?? "0.0");
 
             Console.Write("Текущий пинг (мс): ");
-            int ping = int.Parse(Console.ReadLine());
+            int ping = int.Parse(Console.ReadLine() ?? "0");
 
             Console.Write("Это тестовый запуск? (true/false): ");
-            bool isTest = bool.Parse(Console.ReadLine());
+            bool isTest = bool.Parse(Console.ReadLine() ?? "false");
 
             double onlinePercent = ((double)online / maxPlayers) * 100;
             double freeRam = maxRam - usedRam;
